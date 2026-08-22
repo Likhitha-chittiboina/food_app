@@ -14,8 +14,8 @@ STEP 1: RUN THE BACKEND SERVER
    npm install
 4. Start the backend server:
    npm start
-   
-* The backend server will start running on: http://localhost:5000
+ The backend server will start running on: http://localhost:5000
+   http://localhost:5000
 * You can test the restaurants API at: http://localhost:5000/api/restaurants
 
 ------------------------------------------------------------------------

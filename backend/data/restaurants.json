@@ -8,39 +8,14 @@
     "deliveryTime": 25,
     "costForTwo": 400,
     "veg": false,
+    "location": "Guntur",
     "menu": [
-      {
-        "id": "101",
-        "name": "Chicken Tikka Masala",
-        "price": 280,
-        "description": "Roasted marinated chicken chunks in a rich, creamy, and spiced tomato sauce.",
-        "isVeg": false,
-        "rating": 4.5
-      },
-      {
-        "id": "102",
-        "name": "Paneer Butter Masala",
-        "price": 240,
-        "description": "Cottage cheese cubes cooked in a rich, creamy tomato gravy with butter.",
-        "isVeg": true,
-        "rating": 4.4
-      },
-      {
-        "id": "103",
-        "name": "Butter Naan",
-        "price": 50,
-        "description": "Soft and fluffy flatbread made of all-purpose flour, baked in a tandoor and glazed with butter.",
-        "isVeg": true,
-        "rating": 4.6
-      },
-      {
-        "id": "104",
-        "name": "Hyderabadi Chicken Biryani",
-        "price": 320,
-        "description": "Richly spiced aromatic rice cooked with marinated chicken, served with raita.",
-        "isVeg": false,
-        "rating": 4.8
-      }
+      { "id": "101", "name": "Chicken Tikka Masala", "price": 280, "description": "Roasted marinated chicken chunks in a rich, creamy, and spiced tomato sauce.", "isVeg": false, "rating": 4.5 },
+      { "id": "102", "name": "Paneer Butter Masala", "price": 240, "description": "Cottage cheese cubes cooked in a rich, creamy tomato gravy with butter.", "isVeg": true, "rating": 4.4 },
+      { "id": "103", "name": "Butter Naan", "price": 50, "description": "Soft flatbread baked in tandoor and glazed with fresh butter.", "isVeg": true, "rating": 4.6 },
+      { "id": "104", "name": "Hyderabadi Chicken Biryani", "price": 320, "description": "Richly spiced aromatic rice cooked with tender chicken.", "isVeg": false, "rating": 4.8 },
+      { "id": "105", "name": "Veg Diwani Handi", "price": 220, "description": "Mixed vegetables cooked in a rich spinach and cashew nut gravy.", "isVeg": true, "rating": 4.1 },
+      { "id": "106", "name": "Tandoori Chicken (Half)", "price": 270, "description": "Chicken marinated in yogurt and spices, roasted in a tandoor.", "isVeg": false, "rating": 4.6 }
     ]
   },
   {
@@ -52,279 +27,326 @@
     "deliveryTime": 30,
     "costForTwo": 500,
     "veg": true,
+    "location": "Guntur",
     "menu": [
-      {
-        "id": "201",
-        "name": "Margherita Pizza",
-        "price": 249,
-        "description": "Classic cheese and tomato sauce base with fresh basil leaves.",
-        "isVeg": true,
-        "rating": 4.3
-      },
-      {
-        "id": "202",
-        "name": "Farmhouse Pizza",
-        "price": 349,
-        "description": "Delightful combination of onion, capsicum, tomato, and grilled mushroom.",
-        "isVeg": true,
-        "rating": 4.5
-      },
-      {
-        "id": "203",
-        "name": "Garlic Breadsticks",
-        "price": 129,
-        "description": "Baked garlic breadsticks served with creamy cheesy dip.",
-        "isVeg": true,
-        "rating": 4.2
-      },
-      {
-        "id": "204",
-        "name": "Creamy White Sauce Pasta",
-        "price": 229,
-        "description": "Penne pasta cooked in a velvety white cream sauce with exotic vegetables.",
-        "isVeg": true,
-        "rating": 4.4
-      }
+      { "id": "201", "name": "Margherita Pizza", "price": 249, "description": "Classic cheese and tomato sauce base with fresh basil.", "isVeg": true, "rating": 4.3 },
+      { "id": "202", "name": "Farmhouse Pizza", "price": 349, "description": "Delightful combination of onion, capsicum, tomato, and grilled mushroom.", "isVeg": true, "rating": 4.5 },
+      { "id": "203", "name": "Garlic Breadsticks", "price": 129, "description": "Baked garlic breadsticks served with creamy cheesy dip.", "isVeg": true, "rating": 4.2 },
+      { "id": "204", "name": "Creamy White Sauce Pasta", "price": 229, "description": "Penne pasta cooked in a velvety white cream sauce with exotic vegetables.", "isVeg": true, "rating": 4.4 },
+      { "id": "205", "name": "Stuffed Garlic Bread", "price": 169, "description": "Garlic bread stuffed with sweet corn, jalapenos, and mozzarella cheese.", "isVeg": true, "rating": 4.6 },
+      { "id": "206", "name": "Choco Lava Cake", "price": 99, "description": "Warm chocolate cake with molten chocolate core.", "isVeg": true, "rating": 4.7 }
     ]
   },
   {
     "id": "3",
-    "name": "Green Bowl Co.",
-    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop&q=60",
-    "cuisines": ["Healthy Food", "Salads", "Juices"],
-    "avgRating": 4.6,
+    "name": "Subway Club",
+    "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Healthy Food", "Salads", "Sandwiches"],
+    "avgRating": 4.2,
     "deliveryTime": 20,
     "costForTwo": 350,
-    "veg": true,
+    "veg": false,
+    "location": "Vijayawada",
     "menu": [
-      {
-        "id": "301",
-        "name": "Quinoa Avocado Salad",
-        "price": 210,
-        "description": "Fresh quinoa packed with avocado, cherry tomatoes, cucumbers, and a lemon vinaigrette.",
-        "isVeg": true,
-        "rating": 4.7
-      },
-      {
-        "id": "302",
-        "name": "High Protein Paneer Bowl",
-        "price": 240,
-        "description": "Grilled paneer blocks served on a bed of brown rice with sautéed veggies.",
-        "isVeg": true,
-        "rating": 4.5
-      },
-      {
-        "id": "303",
-        "name": "Cold Pressed Green Detox Juice",
-        "price": 120,
-        "description": "Refreshing blend of spinach, cucumber, green apple, mint, and lemon.",
-        "isVeg": true,
-        "rating": 4.3
-      }
+      { "id": "301", "name": "Paneer Tikka Sub (6 inch)", "price": 199, "description": "Fresh bread toasted with paneer tikka, veggies, and delicious sauces.", "isVeg": true, "rating": 4.4 },
+      { "id": "302", "name": "Chicken Teriyaki Sub (6 inch)", "price": 239, "description": "Teriyaki glazed chicken strips with selection of fresh veggies.", "isVeg": false, "rating": 4.6 },
+      { "id": "303", "name": "Aloo Patty Sub (6 inch)", "price": 169, "description": "Healthy potato patty sub topped with mint mayo and veggies.", "isVeg": true, "rating": 4.1 },
+      { "id": "304", "name": "Veg Shammi Salad", "price": 219, "description": "High protein salad containing veg shammi kebabs, lettuce, olives, and dressing.", "isVeg": true, "rating": 4.3 },
+      { "id": "305", "name": "Turkey Breast Sub (6 inch)", "price": 249, "description": "Sliced turkey breast served warm with fresh farm veggies.", "isVeg": false, "rating": 4.5 },
+      { "id": "306", "name": "Chocolate Chip Cookie", "price": 50, "description": "Soft and gooey freshly baked chocolate cookie.", "isVeg": true, "rating": 4.4 }
     ]
   },
   {
     "id": "4",
-    "name": "Burger Spot",
+    "name": "Burger King Kong",
     "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&auto=format&fit=crop&q=60",
-    "cuisines": ["Burgers", "Fast Food", "Beverages"],
+    "cuisines": ["Burgers", "Fast Food", "Fries"],
     "avgRating": 4.1,
     "deliveryTime": 18,
     "costForTwo": 300,
     "veg": false,
+    "location": "Vijayawada",
     "menu": [
-      {
-        "id": "401",
-        "name": "Classic Veg Burger",
-        "price": 99,
-        "description": "Crispy vegetable patty, lettuce, tomato, and mayonnaise in toasted buns.",
-        "isVeg": true,
-        "rating": 4.0
-      },
-      {
-        "id": "402",
-        "name": "Double Cheese Chicken Burger",
-        "price": 179,
-        "description": "Flame-grilled chicken patty topped with double cheddar cheese and secret sauce.",
-        "isVeg": false,
-        "rating": 4.4
-      },
-      {
-        "id": "403",
-        "name": "Peri Peri French Fries",
-        "price": 119,
-        "description": "Crispy golden fries tossed in spicy peri peri seasoning.",
-        "isVeg": true,
-        "rating": 4.2
-      },
-      {
-        "id": "404",
-        "name": "Chocolate Oreo Shake",
-        "price": 149,
-        "description": "Thick milkshake blended with chocolate syrup and crunchy Oreo cookies.",
-        "isVeg": true,
-        "rating": 4.5
-      }
+      { "id": "401", "name": "Crispy Veg Burger", "price": 99, "description": "Crispy vegetable patty, lettuce, tomato, and mayo in toasted buns.", "isVeg": true, "rating": 4.0 },
+      { "id": "402", "name": "Double Cheese Whopper Chicken", "price": 189, "description": "Flame-grilled chicken patty topped with double cheddar cheese.", "isVeg": false, "rating": 4.5 },
+      { "id": "403", "name": "Peri Peri French Fries", "price": 119, "description": "Crispy fries tossed in spicy peri peri seasoning.", "isVeg": true, "rating": 4.2 },
+      { "id": "404", "name": "Veg Whopper", "price": 149, "description": "Signature plant-based patty with lettuce, pickle, onion, and tomatoes.", "isVeg": true, "rating": 4.3 },
+      { "id": "405", "name": "Crispy Chicken Wings (4 Pcs)", "price": 169, "description": "Spicy breaded chicken wings deep fried until crispy.", "isVeg": false, "rating": 4.4 },
+      { "id": "406", "name": "Strawberry Milkshake", "price": 129, "description": "Thick strawberry milkshake blended with ice cream.", "isVeg": true, "rating": 4.2 }
     ]
   },
   {
     "id": "5",
-    "name": "Southern Delight",
+    "name": "Amaravathi Delights",
     "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500&auto=format&fit=crop&q=60",
-    "cuisines": ["South Indian", "Kerala", "Chettinad"],
-    "avgRating": 4.4,
-    "deliveryTime": 22,
-    "costForTwo": 250,
+    "cuisines": ["South Indian", "Tiffins", "Andhra Meal"],
+    "avgRating": 4.6,
+    "deliveryTime": 15,
+    "costForTwo": 200,
     "veg": true,
+    "location": "Vijayawada",
     "menu": [
-      {
-        "id": "501",
-        "name": "Masala Dosa",
-        "price": 90,
-        "description": "Thin crispy crepe made of fermented rice batter, filled with spiced potato mash.",
-        "isVeg": true,
-        "rating": 4.6
-      },
-      {
-        "id": "502",
-        "name": "Steamed Idli (2 Pcs)",
-        "price": 50,
-        "description": "Soft and fluffy steamed rice cakes served with sambar and coconut chutney.",
-        "isVeg": true,
-        "rating": 4.5
-      },
-      {
-        "id": "503",
-        "name": "Medu Vada (2 Pcs)",
-        "price": 60,
-        "description": "Deep-fried lentil fritters with a crispy exterior and soft interior.",
-        "isVeg": true,
-        "rating": 4.3
-      },
-      {
-        "id": "504",
-        "name": "Filter Coffee",
-        "price": 40,
-        "description": "Traditional South Indian hot beverage brewed using chicory-blended coffee powder.",
-        "isVeg": true,
-        "rating": 4.8
-      }
+      { "id": "501", "name": "Ghee Karam Dosa", "price": 110, "description": "Crispy crepe coated with spicy red chutney and ghee.", "isVeg": true, "rating": 4.8 },
+      { "id": "502", "name": "Babai Hotel Idli (2 Pcs)", "price": 70, "description": "Soft idli topped with butter, ghee, and karampodi.", "isVeg": true, "rating": 4.9 },
+      { "id": "503", "name": "Filter Coffee", "price": 40, "description": "Traditional South Indian hot filter coffee.", "isVeg": true, "rating": 4.7 },
+      { "id": "504", "name": "Onion Ravva Dosa", "price": 120, "description": "Crispy semolina crepe loaded with chopped onions and cumin.", "isVeg": true, "rating": 4.5 },
+      { "id": "505", "name": "Poori Curry (3 Pcs)", "price": 90, "description": "Golden puffed wheat flatbread served with potato curry.", "isVeg": true, "rating": 4.6 },
+      { "id": "506", "name": "Special Upma Pesarattu", "price": 130, "description": "Green gram crepe stuffed with savory semolina upma.", "isVeg": true, "rating": 4.8 }
     ]
   },
   {
     "id": "6",
-    "name": "Wok & Roll",
-    "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&auto=format&fit=crop&q=60",
-    "cuisines": ["Chinese", "Asian", "Noodles"],
-    "avgRating": 4.2,
-    "deliveryTime": 28,
-    "costForTwo": 450,
+    "name": "Paradise Biryani",
+    "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Biryani", "Kebab", "Mughlai"],
+    "avgRating": 4.4,
+    "deliveryTime": 25,
+    "costForTwo": 500,
     "veg": false,
+    "location": "Hyderabad",
     "menu": [
-      {
-        "id": "601",
-        "name": "Veg Hakka Noodles",
-        "price": 180,
-        "description": "Wok-tossed noodles with colorful julienned vegetables and light soy sauce.",
-        "isVeg": true,
-        "rating": 4.1
-      },
-      {
-        "id": "602",
-        "name": "Chilli Chicken Dry",
-        "price": 260,
-        "description": "Crispy fried chicken chunks tossed in spicy soy chili sauce with bell peppers.",
-        "isVeg": false,
-        "rating": 4.5
-      },
-      {
-        "id": "603",
-        "name": "Veg Fried Rice",
-        "price": 170,
-        "description": "Fluffy long-grain rice stir-fried with finely chopped garden vegetables.",
-        "isVeg": true,
-        "rating": 4.2
-      },
-      {
-        "id": "604",
-        "name": "Steamed Chicken Momos (6 Pcs)",
-        "price": 160,
-        "description": "Delicious dumplings filled with minced seasoned chicken, steamed to perfection.",
-        "isVeg": false,
-        "rating": 4.4
-      }
+      { "id": "601", "name": "Special Chicken Biryani", "price": 349, "description": "Legendary long-grain basmati rice with chicken and spices.", "isVeg": false, "rating": 4.7 },
+      { "id": "602", "name": "Double Ka Meetha", "price": 99, "description": "Traditional bread pudding dessert cooked with milk and dry fruits.", "isVeg": true, "rating": 4.5 },
+      { "id": "603", "name": "Chicken Reshmi Kebab", "price": 280, "description": "Boneless chicken breast pieces marinated in spices and cream.", "isVeg": false, "rating": 4.4 },
+      { "id": "604", "name": "Mutton Biryani (Single)", "price": 399, "description": "Slow cooked basmati rice with tender mutton chops.", "isVeg": false, "rating": 4.8 },
+      { "id": "605", "name": "Paneer Tikka Kebab", "price": 240, "description": "Marinated paneer skewers roasted in charcoal tandoor.", "isVeg": true, "rating": 4.3 },
+      { "id": "606", "name": "Mirchi Ka Salan", "price": 60, "description": "Traditional spicy peanut and chili curry gravy.", "isVeg": true, "rating": 4.5 }
     ]
   },
   {
     "id": "7",
-    "name": "Sweet Treat Desserts",
-    "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&auto=format&fit=crop&q=60",
-    "cuisines": ["Desserts", "Bakery", "Ice Cream"],
-    "avgRating": 4.7,
-    "deliveryTime": 15,
-    "costForTwo": 200,
-    "veg": true,
+    "name": "Pista House",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Haleem", "Bakery", "Desserts"],
+    "avgRating": 4.5,
+    "deliveryTime": 20,
+    "costForTwo": 300,
+    "veg": false,
+    "location": "Hyderabad",
     "menu": [
-      {
-        "id": "701",
-        "name": "Chocolate Lava Cake",
-        "price": 110,
-        "description": "Warm chocolate cake with a molten chocolate center, served with powdered sugar.",
-        "isVeg": true,
-        "rating": 4.8
-      },
-      {
-        "id": "702",
-        "name": "New York Cheesecake (Slice)",
-        "price": 190,
-        "description": "Rich and creamy baked cheesecake slice on a graham cracker crust.",
-        "isVeg": true,
-        "rating": 4.6
-      },
-      {
-        "id": "703",
-        "name": "Double Scoop Choco Fudge Ice Cream",
-        "price": 120,
-        "description": "Rich chocolate ice cream with fudge swirls and chocolate chips.",
-        "isVeg": true,
-        "rating": 4.5
-      }
+      { "id": "701", "name": "Mutton Haleem", "price": 260, "description": "Rich stew of mutton, lentils, wheat, and spices cooked to paste consistency.", "isVeg": false, "rating": 4.9 },
+      { "id": "702", "name": "Osmania Biscuits (Box of 12)", "price": 120, "description": "Classic sweet-salty biscuits perfect with evening tea.", "isVeg": true, "rating": 4.8 },
+      { "id": "703", "name": "Zafrani Chai (Flask)", "price": 99, "description": "Irani tea infused with saffron threads.", "isVeg": true, "rating": 4.7 },
+      { "id": "704", "name": "Apricot Delight", "price": 149, "description": "Famous stewed apricot dessert topped with fresh cream.", "isVeg": true, "rating": 4.8 },
+      { "id": "705", "name": "Chicken Puff", "price": 45, "description": "Crispy layered puff pastry filled with spiced chicken.", "isVeg": false, "rating": 4.2 },
+      { "id": "706", "name": "Veg Manchurian Roll", "price": 90, "description": "Indian street style roll stuffed with dry veg manchurian.", "isVeg": true, "rating": 4.1 }
     ]
   },
   {
     "id": "8",
-    "name": "Chai & Chatpatas",
-    "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=500&auto=format&fit=crop&q=60",
-    "cuisines": ["Street Food", "Snacks", "Tea"],
-    "avgRating": 4.0,
-    "deliveryTime": 15,
-    "costForTwo": 150,
-    "veg": true,
+    "name": "Kritunga Restaurant",
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Rayalaseema", "Spicy Indian", "Andhra Style"],
+    "avgRating": 4.1,
+    "deliveryTime": 30,
+    "costForTwo": 450,
+    "veg": false,
+    "location": "Hyderabad",
     "menu": [
-      {
-        "id": "801",
-        "name": "Masala Chai (Flask)",
-        "price": 80,
-        "description": "Brewed black tea milk mixture with ginger, cardamom, and secret spices.",
-        "isVeg": true,
-        "rating": 4.7
-      },
-      {
-        "id": "802",
-        "name": "Samosa (2 Pcs)",
-        "price": 40,
-        "description": "Crispy pastry pockets filled with spiced potato and peas mixture.",
-        "isVeg": true,
-        "rating": 4.3
-      },
-      {
-        "id": "803",
-        "name": "Paneer Pakoda",
-        "price": 120,
-        "description": "Spiced gram-flour battered deep-fried paneer slices.",
-        "isVeg": true,
-        "rating": 4.1
-      }
+      { "id": "801", "name": "Ragi Sangati with Natukodi Pulusu", "price": 380, "description": "Traditional ragi balls served with country chicken curry cooked in Rayalaseema style.", "isVeg": false, "rating": 4.6 },
+      { "id": "802", "name": "Spicy Gongura Mutton Biryani", "price": 360, "description": "Mutton biryani made with spicy sour sorrel leaves (Gongura).", "isVeg": false, "rating": 4.5 },
+      { "id": "803", "name": "Paneer Veduru Fry", "price": 260, "description": "Paneer blocks marinated and cooked inside bamboo shoots.", "isVeg": true, "rating": 4.2 },
+      { "id": "804", "name": "Guntur Mirchi Chicken", "price": 290, "description": "Super hot dry chicken stir fried with green chilies.", "isVeg": false, "rating": 4.4 },
+      { "id": "805", "name": "Royyala (Prawns) Iguru", "price": 340, "description": "Thick prawns gravy made in traditional Andhra style.", "isVeg": false, "rating": 4.6 },
+      { "id": "806", "name": "Jonna Rotte (2 Pcs)", "price": 60, "description": "Healthy flatbread made of sorghum/jowar flour.", "isVeg": true, "rating": 4.3 }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Nellore Chepala Pulusu",
+    "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Seafood", "Nellore Style", "Andhra Curry"],
+    "avgRating": 4.7,
+    "deliveryTime": 22,
+    "costForTwo": 400,
+    "veg": false,
+    "location": "Nellore",
+    "menu": [
+      { "id": "901", "name": "Nellore Korrameenu Pulusu", "price": 350, "description": "Fish curry cooked in raw mango pulp and sour tamarind gravy.", "isVeg": false, "rating": 4.9 },
+      { "id": "902", "name": "Rice Plates with Fish Fry", "price": 220, "description": "Steamed hot rice served with fish fry and spicy rasam.", "isVeg": false, "rating": 4.6 },
+      { "id": "903", "name": "Ragi Malt Drink", "price": 50, "description": "Healthy finger millet cold malt drink with buttermilk.", "isVeg": true, "rating": 4.4 },
+      { "id": "904", "name": "Spicy Crab Masala", "price": 380, "description": "Sea crab cooked in rich black pepper and coconut spice paste.", "isVeg": false, "rating": 4.7 },
+      { "id": "905", "name": "Nellore Biryani Chicken", "price": 299, "description": "Mildly spiced fragrant white rice served with dry chicken fry.", "isVeg": false, "rating": 4.5 },
+      { "id": "906", "name": "Gongura Pachadi Rice", "price": 140, "description": "Rice mixed with authentic gongura pickle and ghee.", "isVeg": true, "rating": 4.8 }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Nellore Ghee Roast",
+    "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Tiffins", "South Indian", "Fast Food"],
+    "avgRating": 4.4,
+    "deliveryTime": 15,
+    "costForTwo": 200,
+    "veg": true,
+    "location": "Nellore",
+    "menu": [
+      { "id": "1001", "name": "Nellore Neyyi Karam Dosa", "price": 99, "description": "Signature Nellore dosa loaded with karampodi and pure ghee.", "isVeg": true, "rating": 4.8 },
+      { "id": "1002", "name": "Steamed Karam Idli (4 Pcs)", "price": 70, "description": "Idli tossed with spicy red pepper karam chutney.", "isVeg": true, "rating": 4.5 },
+      { "id": "1003", "name": "Special Ghee Vada", "price": 80, "description": "Fried lentil donuts soaked in hot sambar with ghee.", "isVeg": true, "rating": 4.6 },
+      { "id": "1004", "name": "Ravva Khara Bath", "price": 60, "description": "Savory vegetable semolina pudding served with coconut chutney.", "isVeg": true, "rating": 4.3 }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Vizag Sea View Bites",
+    "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Seafood", "Chinese", "Fast Food"],
+    "avgRating": 4.3,
+    "deliveryTime": 25,
+    "costForTwo": 450,
+    "veg": false,
+    "location": "Vizag",
+    "menu": [
+      { "id": "1101", "name": "Apollo Fish", "price": 280, "description": "Spicy deep-fried boneless fish fingers tossed in garlic and green chili paste.", "isVeg": false, "rating": 4.6 },
+      { "id": "1102", "name": "Schezwan Prawn Noodles", "price": 260, "description": "Fiery noodles tossed with prawns and spicy Schezwan sauce.", "isVeg": false, "rating": 4.5 },
+      { "id": "1103", "name": "Crispy Baby Corn Fry", "price": 180, "description": "Deep-fried baby corn strips tossed in onion, capsicum, and dry spices.", "isVeg": true, "rating": 4.3 },
+      { "id": "1104", "name": "Vizag Beachside Tomato Bajji", "price": 99, "description": "Fried tomato dumplings stuffed with puffed rice mixture.", "isVeg": true, "rating": 4.8 },
+      { "id": "1105", "name": "Ginger Fish Curry", "price": 310, "description": "Tangy fish fillets cooked in ginger garlic spice gravy.", "isVeg": false, "rating": 4.4 },
+      { "id": "1106", "name": "Mixed Fried Rice", "price": 270, "description": "Wok tossed fried rice with egg, chicken, and shrimp.", "isVeg": false, "rating": 4.5 }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Beachside Bakers",
+    "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Desserts", "Bakery", "Beverages"],
+    "avgRating": 4.5,
+    "deliveryTime": 15,
+    "costForTwo": 250,
+    "veg": true,
+    "location": "Vizag",
+    "menu": [
+      { "id": "1201", "name": "Vizag special Walnut Brownie", "price": 120, "description": "Warm chocolate brownie packed with walnuts.", "isVeg": true, "rating": 4.8 },
+      { "id": "1202", "name": "Cold Coffee with Vanilla Scoop", "price": 140, "description": "Creamy cold coffee topped with vanilla ice cream.", "isVeg": true, "rating": 4.6 },
+      { "id": "1203", "name": "Red Velvet Cupcake", "price": 79, "description": "Soft red velvet cake cupcake topped with cream cheese frosting.", "isVeg": true, "rating": 4.5 }
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Nandi Restaurant",
+    "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Andhra Thali", "South Indian", "North Indian"],
+    "avgRating": 4.4,
+    "deliveryTime": 15,
+    "costForTwo": 300,
+    "veg": true,
+    "location": "Tirupati",
+    "menu": [
+      { "id": "1301", "name": "Special Nandi Andhra Thali", "price": 220, "description": "Full meals with rice, pappu, sambar, rasam, curd, sweet, and pure ghee.", "isVeg": true, "rating": 4.9 },
+      { "id": "1302", "name": "Steamed Karam Idli (2 Pcs)", "price": 60, "description": "Ghee idli sprinkled with spice powder.", "isVeg": true, "rating": 4.6 },
+      { "id": "1303", "name": "Tirupati Laddu (Big)", "price": 50, "description": "Traditional chickpea flour sweet ball.", "isVeg": true, "rating": 4.9 },
+      { "id": "1304", "name": "Cashew Upma Dosa", "price": 139, "description": "Crepe served with upma and cashew nuts.", "isVeg": true, "rating": 4.7 }
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Kurnool Royal Biryani",
+    "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Biryani", "Rayalaseema", "Kebab"],
+    "avgRating": 4.2,
+    "deliveryTime": 28,
+    "costForTwo": 400,
+    "veg": false,
+    "location": "Kurnool",
+    "menu": [
+      { "id": "1401", "name": "Kurnool special Mutton Biryani", "price": 360, "description": "Authentic local mutton biryani.", "isVeg": false, "rating": 4.7 },
+      { "id": "1402", "name": "Gongura Chicken Roast", "price": 280, "description": "Spicy roasted chicken cooked in gongura leaves.", "isVeg": false, "rating": 4.5 },
+      { "id": "1403", "name": "Rumali Roti", "price": 40, "description": "Soft thin bread.", "isVeg": true, "rating": 4.2 }
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Ongole Bull Bakers",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Cakes", "Bakery", "Fast Food"],
+    "avgRating": 4.3,
+    "deliveryTime": 18,
+    "costForTwo": 250,
+    "veg": true,
+    "location": "Ongole",
+    "menu": [
+      { "id": "1501", "name": "Black Forest Cake (500g)", "price": 399, "description": "Fresh cream chocolate cake decorated with cherries.", "isVeg": true, "rating": 4.6 },
+      { "id": "1502", "name": "Crispy Paneer Burger", "price": 120, "description": "Veg burger loaded with fresh paneer patty.", "isVeg": true, "rating": 4.4 },
+      { "id": "1503", "name": "Sweet Lassi (Big)", "price": 60, "description": "Thick sweetened yogurt beverage.", "isVeg": true, "rating": 4.5 }
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Bangalore Cafe",
+    "image": "https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["South Indian", "Beverages", "Snacks"],
+    "avgRating": 4.5,
+    "deliveryTime": 15,
+    "costForTwo": 180,
+    "veg": true,
+    "location": "Bangalore",
+    "menu": [
+      { "id": "1601", "name": "Ghee Thatte Idli", "price": 60, "description": "Famous flat disk idli topped with podi and ghee.", "isVeg": true, "rating": 4.8 },
+      { "id": "1602", "name": "Bangalore Filter Coffee", "price": 30, "description": "Freshly brewed strong coffee.", "isVeg": true, "rating": 4.7 },
+      { "id": "1603", "name": "Crispy Onion Vada (2 Pcs)", "price": 50, "description": "Lentil donut fried crispy with onions.", "isVeg": true, "rating": 4.4 }
+    ]
+  },
+  {
+    "id": "17",
+    "name": "MTR Meals",
+    "image": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Karnataka", "Tiffins", "Pure Veg"],
+    "avgRating": 4.6,
+    "deliveryTime": 20,
+    "costForTwo": 350,
+    "veg": true,
+    "location": "Bangalore",
+    "menu": [
+      { "id": "1701", "name": "Rava Idli (2 Pcs)", "price": 90, "description": "Classic semolina idli served with ghee and potato saagu.", "isVeg": true, "rating": 4.7 },
+      { "id": "1702", "name": "Bisi Bele Bath", "price": 110, "description": "Spicy lentil rice cooked with vegetables and ghee.", "isVeg": true, "rating": 4.8 },
+      { "id": "1703", "name": "Kesari Bath", "price": 70, "description": "Sweet semolina pudding flavoured with saffron.", "isVeg": true, "rating": 4.5 }
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Saravana Bhavan",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Tamil Nadu", "Chettinad", "South Indian"],
+    "avgRating": 4.4,
+    "deliveryTime": 15,
+    "costForTwo": 250,
+    "veg": true,
+    "location": "Chennai",
+    "menu": [
+      { "id": "1801", "name": "Special Ghee Roast Dosa", "price": 130, "description": "Crispy long paper dosa roasted with ghee.", "isVeg": true, "rating": 4.8 },
+      { "id": "1802", "name": "Sambhar Vada (2 Pcs)", "price": 80, "description": "Fried medu vada soaked in piping hot sambar.", "isVeg": true, "rating": 4.6 },
+      { "id": "1803", "name": "Mini Idli (14 Pcs)", "price": 90, "description": "Small bite-sized idlis dipped in sambar and ghee.", "isVeg": true, "rating": 4.7 }
+    ]
+  },
+  {
+    "id": "19",
+    "name": "Chettinad Kitchen",
+    "image": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Chettinad", "Spicy Chicken", "South Indian"],
+    "avgRating": 4.3,
+    "deliveryTime": 25,
+    "costForTwo": 400,
+    "veg": false,
+    "location": "Chennai",
+    "menu": [
+      { "id": "1901", "name": "Chettinad Chicken Curry", "price": 290, "description": "Spicy chicken cooked in dry roasted coconut and pepper spices.", "isVeg": false, "rating": 4.7 },
+      { "id": "1902", "name": "Malabar Parotta (2 Pcs)", "price": 60, "description": "Layered soft flaky flatbread.", "isVeg": true, "rating": 4.5 },
+      { "id": "1903", "name": "Chicken 65", "price": 240, "description": "Deep-fried spicy chicken appetizer.", "isVeg": false, "rating": 4.4 }
+    ]
+  },
+  {
+    "id": "20",
+    "name": "Rayalaseema Ruchulu",
+    "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=500&auto=format&fit=crop&q=60",
+    "cuisines": ["Rayalaseema", "Spicy Indian", "Mutton"],
+    "avgRating": 4.5,
+    "deliveryTime": 28,
+    "costForTwo": 450,
+    "location": "Tirupati",
+    "menu": [
+      { "id": "2001", "name": "Mutton Keema Dosa", "price": 220, "description": "Dosa topped with spicy minced mutton keema.", "isVeg": false, "rating": 4.8 },
+      { "id": "2002", "name": "Ulava Charu Biryani", "price": 320, "description": "Rice cooked with thick horse gram soup and chicken.", "isVeg": false, "rating": 4.6 }
     ]
   }
 ]

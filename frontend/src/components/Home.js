@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import RestaurantCard from './RestaurantCard';
 import Shimmer from './Shimmer';
 import useOnlineStatus from '../utils/useOnlineStatus';
+import { useUser } from '../utils/userContext';
 
 const Home = () => {
   const [listOfRestaurants, setListOfRestaurants] = useState([]);
@@ -18,13 +19,14 @@ const Home = () => {
   });
 
   const isOnline = useOnlineStatus();
+  const { selectedLocation } = useUser();
 
-  // Fetch data on mount & when filters update
+  // Fetch data on mount & when filters or location updates
   useEffect(() => {
     if (isOnline) {
       fetchRestaurants();
     }
-  }, [isOnline, activeFilters]);
+  }, [isOnline, activeFilters, selectedLocation]);
 
   const fetchRestaurants = async () => {
     try {
@@ -33,6 +35,7 @@ const Home = () => {
 
       // Build query parameters
       const params = new URLSearchParams();
+      if (selectedLocation) params.append('location', selectedLocation);
       if (activeFilters.topRated) params.append('topRated', 'true');
       if (activeFilters.vegOnly) params.append('vegOnly', 'true');
       if (activeFilters.fastDelivery) params.append('fastDelivery', 'true');

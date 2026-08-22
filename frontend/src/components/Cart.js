@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { useCart } from '../utils/cartContext';
+import { useUser } from '../utils/userContext';
 
 const Cart = () => {
   const { cartItems, addToCart, removeFromCart, clearCart, getCartTotal } = useCart();
+  const { isLoggedIn } = useUser();
   const [orderStatus, setOrderStatus] = useState('idle'); // idle | placing | success | error
   const [orderDetails, setOrderDetails] = useState(null);
+  const location = useLocation();
 
   const totalItemCost = getCartTotal();
   const deliveryCharge = totalItemCost > 0 ? 40 : 0;
@@ -76,7 +79,7 @@ const Cart = () => {
 
         <Link
           to="/"
-          className="inline-block bg-orange-50 text-white font-bold px-8 py-3 rounded-xl hover:bg-orange-600 transition-colors shadow-md shadow-orange-500/10 hover:shadow-lg"
+          className="inline-block bg-orange-500 text-white font-bold px-8 py-3 rounded-xl hover:bg-orange-600 transition-colors shadow-md shadow-orange-500/10 hover:shadow-lg"
         >
           Explore More Food
         </Link>
@@ -186,23 +189,33 @@ const Cart = () => {
               </div>
 
               {/* Place Order CTA */}
-              <button
-                disabled={orderStatus === 'placing'}
-                onClick={handlePlaceOrder}
-                className="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3.5 rounded-xl shadow-md hover:shadow-lg hover:shadow-orange-500/10 transition-all duration-200 active:scale-95 flex items-center justify-center gap-2"
-              >
-                {orderStatus === 'placing' ? (
-                  <>
-                    <svg className="animate-spin h-5 w-5 text-white" fill="none" viewBox="0 0 24 24">
-                      <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
-                      <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
-                    </svg>
-                    <span>Placing Order...</span>
-                  </>
-                ) : (
-                  <span>Place Order & Pay</span>
-                )}
-              </button>
+              {isLoggedIn ? (
+                <button
+                  disabled={orderStatus === 'placing'}
+                  onClick={handlePlaceOrder}
+                  className="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3.5 rounded-xl shadow-md hover:shadow-lg hover:shadow-orange-500/10 transition-all duration-200 active:scale-95 flex items-center justify-center gap-2"
+                >
+                  {orderStatus === 'placing' ? (
+                    <>
+                      <svg className="animate-spin h-5 w-5 text-white" fill="none" viewBox="0 0 24 24">
+                        <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+                        <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
+                      </svg>
+                      <span>Placing Order...</span>
+                    </>
+                  ) : (
+                    <span>Place Order & Pay</span>
+                  )}
+                </button>
+              ) : (
+                <Link
+                  to="/login"
+                  state={{ from: location }}
+                  className="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3.5 rounded-xl shadow-md hover:shadow-lg hover:shadow-orange-500/10 transition-all duration-200 active:scale-95 flex items-center justify-center gap-2"
+                >
+                  Login to Place Order
+                </Link>
+              )}
             </div>
           </div>
         </div>
@@ -212,3 +225,4 @@ const Cart = () => {
 };
 
 export default Cart;
+

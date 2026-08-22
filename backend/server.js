@@ -23,6 +23,14 @@ app.get('/api/restaurants', (req, res) => {
     const data = getRestaurantsData();
     let result = [...data];
 
+    // Location query filtering
+    if (req.query.location) {
+      const locStr = req.query.location.toLowerCase();
+      result = result.filter(
+        (r) => r.location && r.location.toLowerCase() === locStr
+      );
+    }
+
     // Search query filtering
     if (req.query.search) {
       const searchStr = req.query.search.toLowerCase();
