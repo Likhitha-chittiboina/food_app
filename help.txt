@@ -1,0 +1,43 @@
+========================================================================
+                      HOW TO RUN SPICEROUTE FOOD APP
+========================================================================
+
+Follow these simple steps to run the frontend and backend servers together.
+
+------------------------------------------------------------------------
+STEP 1: RUN THE BACKEND SERVER
+------------------------------------------------------------------------
+1. Open a new Command Prompt or Terminal.
+2. Navigate to the backend directory:
+   cd backend
+3. Install dependencies (if not already done):
+   npm install
+4. Start the backend server:
+   npm start
+   
+* The backend server will start running on: http://localhost:5000
+* You can test the restaurants API at: http://localhost:5000/api/restaurants
+
+------------------------------------------------------------------------
+STEP 2: RUN THE FRONTEND APPLICATION
+------------------------------------------------------------------------
+1. Open another separate Command Prompt or Terminal window.
+2. Make sure you are in the root directory (REACT/).
+3. Install dependencies (if not already done):
+   npm install
+4. Start the development server:
+   npm start
+   
+* The bundler (Parcel) will start and serve the app at: http://localhost:1234
+* Open your browser and go to http://localhost:1234 to run the application!
+
+------------------------------------------------------------------------
+TROUBLESHOOTING & HELP:
+------------------------------------------------------------------------
+1. "Port 1234 is already in use"
+   -> If you see this, Parcel will automatically start on another port (e.g. 1235). Check the terminal output to find the correct URL.
+2. "Port 5000 is already in use"
+   -> Make sure you don't have another server running on port 5000. If so, close it and restart.
+3. Network connection issue shown in app
+   -> Check if the backend terminal shows any errors, and make sure backend server is running on http://localhost:5000.
+========================================================================
