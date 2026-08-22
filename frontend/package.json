@@ -1,22 +1,11 @@
 {
-  "name": "react",
+  "name": "food-app-frontend",
   "version": "1.0.0",
-  "description": "This is React",
+  "description": "Frontend UI client for React Food Delivery App",
   "scripts": {
     "start": "parcel index.html",
     "build": "parcel build index.html"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Mounika2320/React.git"
-  },
-  "keywords": [],
-  "author": "Mounika",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/Mounika2320/React/issues"
-  },
-  "homepage": "https://github.com/Mounika2320/React#readme",
   "devDependencies": {
     "autoprefixer": "^10.4.21",
     "parcel": "^2.9.3",

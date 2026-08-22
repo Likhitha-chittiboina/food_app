@@ -7,10 +7,10 @@ Follow these simple steps to run the frontend and backend servers together.
 ------------------------------------------------------------------------
 STEP 1: RUN THE BACKEND SERVER
 ------------------------------------------------------------------------
-1. Open a new Command Prompt or Terminal.
+1. Open a new Command Prompt or Terminal window.
 2. Navigate to the backend directory:
    cd backend
-3. Install dependencies (if not already done):
+3. Install dependencies:
    npm install
 4. Start the backend server:
    npm start
@@ -22,8 +22,9 @@ STEP 1: RUN THE BACKEND SERVER
 STEP 2: RUN THE FRONTEND APPLICATION
 ------------------------------------------------------------------------
 1. Open another separate Command Prompt or Terminal window.
-2. Make sure you are in the root directory (REACT/).
-3. Install dependencies (if not already done):
+2. Navigate to the frontend directory:
+   cd frontend
+3. Install dependencies:
    npm install
 4. Start the development server:
    npm start

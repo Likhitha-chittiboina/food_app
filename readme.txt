@@ -18,25 +18,29 @@ PROJECT DIRECTORY STRUCTURE:
 │   ├── package.json               <-- Backend dependencies config
 │   └── server.js                  <-- Express API Server
 │
-├── src/                           <-- Frontend React Directory
-│   ├── components/                <-- Reusable UI components
-│   │   ├── About.js               <-- About Developer & Project
-│   │   ├── Cart.js                <-- Checkout & Receipt invoice page
-│   │   ├── Header.js              <-- Header with dynamic cart badge & status
-│   │   ├── Home.js                <-- Restaurant grid, search & filters
-│   │   ├── RestaurantCard.js      <-- Restaurant info card UI
-│   │   ├── RestaurantMenu.js      <-- Restaurant menu list with add items
-│   │   └── Shimmer.js             <-- Skeleton screen loader
+├── frontend/                      <-- Frontend UI Client Directory
+│   ├── src/                       <-- Frontend React Code
+│   │   ├── components/            <-- Reusable UI components
+│   │   │   ├── About.js           <-- About Developer & Project
+│   │   │   ├── Cart.js            <-- Checkout & Receipt invoice page
+│   │   │   ├── Header.js          <-- Header with dynamic cart badge & status
+│   │   │   ├── Home.js            <-- Restaurant grid, search & filters
+│   │   │   ├── RestaurantCard.js  <-- Restaurant info card UI
+│   │   │   ├── RestaurantMenu.js  <-- Restaurant menu list with add items
+│   │   │   └── Shimmer.js         <-- Skeleton screen loader
+│   │   │
+│   │   ├── utils/                 <-- Utilities & Hooks
+│   │   │   ├── cartContext.js     <-- Cart global state (Context API)
+│   │   │   └── useOnlineStatus.js <-- Real-time online/offline hook
+│   │   │
+│   │   └── App.js                 <-- Main Routing & App Root
 │   │
-│   ├── utils/                     <-- Utilities & Hooks
-│   │   ├── cartContext.js         <-- Cart global state (Context API)
-│   │   └── useOnlineStatus.js     <-- Real-time online/offline hook
-│   │
-│   └── App.js                     <-- Main Routing & App Root
+│   ├── index.html                 <-- HTML entry point
+│   ├── index.css                  <-- Global Tailwind directives
+│   ├── tailwind.config.js         <-- Tailwind configuration
+│   ├── .postcssrc                 <-- PostCSS config for Tailwind
+│   └── package.json               <-- Frontend dependencies config
 │
-├── index.html                     <-- HTML entry point
-├── index.css                      <-- Global Tailwind directives
-├── tailwind.config.js             <-- Tailwind configuration
 ├── .gitignore                     <-- Ignored files list for Git
 ├── readme.txt                     <-- This readme file
 └── help.txt                       <-- Troubleshooting & Commands instructions

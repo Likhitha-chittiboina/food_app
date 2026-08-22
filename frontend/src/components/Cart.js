@@ -76,7 +76,7 @@ const Cart = () => {
 
         <Link
           to="/"
-          className="inline-block bg-orange-500 text-white font-bold px-8 py-3 rounded-xl hover:bg-orange-600 transition-colors shadow-md shadow-orange-500/10 hover:shadow-lg"
+          className="inline-block bg-orange-50 text-white font-bold px-8 py-3 rounded-xl hover:bg-orange-600 transition-colors shadow-md shadow-orange-500/10 hover:shadow-lg"
         >
           Explore More Food
         </Link>
